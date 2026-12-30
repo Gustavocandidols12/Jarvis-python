@@ -1192,7 +1192,7 @@ class Brain:
             def _conectar_womic():
                 subprocess.run(
                     ["sudo", "-S", "modprobe", "snd-aloop"],
-                    input="@Qnp09c49\n",
+                    input="\n",
                     capture_output=True,
                     text=True
                 )
